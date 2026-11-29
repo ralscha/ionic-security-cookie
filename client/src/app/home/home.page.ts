@@ -1,3 +1,4 @@
+import { DatePipe } from '@angular/common';
 import { Component } from '@angular/core';
 import { httpResource } from '@angular/common/http';
 import { environment } from '../../environments/environment';
@@ -14,9 +15,10 @@ import {
   selector: 'app-home',
   templateUrl: './home.page.html',
   styleUrls: ['./home.page.scss'],
-  imports: [IonHeader, IonToolbar, IonButtons, IonMenuButton, IonTitle, IonContent],
+  imports: [DatePipe, IonHeader, IonToolbar, IonButtons, IonMenuButton, IonTitle, IonContent],
 })
 export class HomePage {
+  readonly established = httpResource<number>(() => ({ url: `${environment.serverURL}/session-established`, credentials: 'include' }));
   readonly message = httpResource.text(
     () => ({
       url: `${environment.serverURL}/secret`,

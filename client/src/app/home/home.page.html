@@ -20,4 +20,5 @@
       }
     </strong>
   </p>
+  @if (established.value(); as time) { <p>Session established {{ time | date:'medium' }}</p> }
 </ion-content>

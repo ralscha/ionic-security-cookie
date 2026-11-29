@@ -49,6 +49,12 @@ public class AuthController {
     this.mailService = mailService;
   }
 
+  @GetMapping("/session-established")
+  @RequireAuthenticated
+  public long sessionEstablished(jakarta.servlet.http.HttpSession session) {
+    return session.getCreationTime();
+  }
+
   @GetMapping("/authenticate")
   public String authenticate(@AuthenticationPrincipal UserDetails user) {
     return user.getAuthorities().stream().map(GrantedAuthority::getAuthority)

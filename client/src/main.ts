@@ -27,6 +27,10 @@ const routes: Routes = [
     canActivate: [canActivateAuthenticated],
   },
   {
+    path: 'cookie-flow',
+    loadComponent: () => import('./app/login/cookie-flow.page').then((m) => m.CookieFlowPage),
+  },
+  {
     path: 'login',
     loadComponent: () => import('./app/login/login.page').then((m) => m.LoginPage),
   },

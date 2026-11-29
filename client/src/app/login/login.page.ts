@@ -1,3 +1,4 @@
+import { RouterLink } from '@angular/router';
 import { Component, inject, signal } from '@angular/core';
 import {
   IonButton,
@@ -26,6 +27,7 @@ interface LoginForm {
   templateUrl: './login.page.html',
   styleUrls: ['./login.page.scss'],
   imports: [
+    RouterLink,
     FormField,
     FormRoot,
     IonHeader,
