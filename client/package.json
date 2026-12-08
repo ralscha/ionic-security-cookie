@@ -40,7 +40,7 @@
     "local-web-server": "5.4.2",
     "prettier": "3.10.2",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.74.0"
+    "typescript-eslint": "8.75.0"
   },
   "overrides": {
     "@babel/core": "7.29.7",
